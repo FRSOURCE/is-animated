@@ -59,7 +59,7 @@
   ],
   "license": "MIT",
   "devDependencies": {
-    "@frsource/eslint-config": "1.86.7",
+    "@frsource/eslint-config": "1.86.8",
     "@frsource/prettier-config": "1.48.4",
     "@frsource/semantic-release-config": "1.117.13",
     "@types/node": "^24.0.0",
